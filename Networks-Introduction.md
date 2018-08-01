@@ -1,6 +1,6 @@
 <b><H3>Importants Definitions</H3></b>
 <p>Internet Protocol (IP):
-<p>Interface: It refer to a group of components that are able to communicate with each other in different levels for give different functionalities to a system
+<p>Interface: It refers to a group of components that are able to communicate with each other in different levels for give different functionalities to a system
 <p>Transmission Control Protocol (TCP):
 <p>User Datagram Protocol (UDP): 
 
