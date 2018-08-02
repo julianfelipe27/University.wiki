@@ -1,14 +1,4 @@
-<b><H3>Importants Definitions</H3></b>
-<p>Communication Protocol: Rules that provides to a system of communication the possibilitie of share information 
-<p>Datagram:
-<p>Domain:  
-<p>Host:
-<p>Internet Protocol (IP):
-<p>Interface: It refers to a group of components that are able to communicate with each other in different levels for give different functionalities to a system
-<p>Port: 
-<p>Topology: Geometric pattern formed by the connections between devices into a network 
-<p>Transmission Control Protocol (TCP):
-<p>User Datagram Protocol (UDP): 
+
 
 <p><p><H1>What is a network?</H1>
 
@@ -66,3 +56,14 @@
 
 <p><p><H1>More information about networks</H1>
 
+<b><H3>Importants Definitions</H3></b>
+<p>Communication Protocol: Rules that provides to a system of communication the possibilitie of share information 
+<p>Datagram:
+<p>Domain:  
+<p>Host:
+<p>Internet Protocol (IP):
+<p>Interface: It refers to a group of components that are able to communicate with each other in different levels for give different functionalities to a system
+<p>Port: 
+<p>Topology: Geometric pattern formed by the connections between devices into a network 
+<p>Transmission Control Protocol (TCP):
+<p>User Datagram Protocol (UDP): 
