@@ -51,6 +51,14 @@
 <p><p><H1>How works a network?</H1>
 
 
+<p>For the operation of a network there must be a couple of important elements that allow the communication of the devices present in it, such as:
+
+<p>Nodes: It can represented by different ways of hardware, for example, computers, printers, routers etc.  
+<p>Links: It are related to the way in which nodes manage to communicate, it can be through cables or wireless signals.
+
+<p>The links are the ones that connect to each of the nodes which can be send and receive information and different virtual resources. Nevertheless certain problems may arise at the moment that a request has place into the network, to avoid this a switch of information should has characteristics like, security, reliability and opportunity.
+
+<p>Networks can be classified by their operation in two, point by point or based on a server.  
 
 <p><p><H1>Inter-Networks</H1>
 
