@@ -30,15 +30,19 @@
 <p>Bus: This has a principal segment where all devices are connected (Picture 2)
 
 ![Picture 2](https://github.com/julianfelipe27/University/blob/master/Networks/Hbus.jpg)
+<p><H6>Picture 2</H6>
+
 
 <p>Star: Devices are connected to a principal device called "concentrator" where the transmissions go trought (Picture 3)
 
 ![Picture 3](https://github.com/julianfelipe27/University/blob/master/Networks/Star.png)
-<p><H6><center>Picture 3</H6>
+
+<p><center><H6>Picture 3</H6>
 
 <p>Ring: Involves all nodes in the transmision of requests and messages (Picture 4)
 
 ![Picture 4](https://github.com/julianfelipe27/University/blob/master/Networks/Ring.png)	
+<p><H6>Picture 4</H6>
 
 
 <p><p><H1>Clasification and types of networks</H1>
