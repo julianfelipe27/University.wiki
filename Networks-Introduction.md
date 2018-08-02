@@ -68,19 +68,21 @@ which covers a series of concepts that you have probably heard, for example:
 <p>Protocols: Rules and procedures to communicate, equivalent to communication protocols (IP, UDP, TCP etc.).
 <p>Reference Model: It is one that allows defining the scope and architecture of a system (OSI Picture 5).
 
+<p>Network based on levels refers to the network is divided into some levels in which communication and exchange of information is treated in different ways to understand in a better way how works a network. 
+
 ![Picture 5](https://github.com/julianfelipe27/University/blob/master/Networks/OSI_Model_v1.svg.png)
 <p><H6>Picture 5</H6>
    
 <b><H3>Important Definitions</H3></b>
 <p>Communication Protocol: Rules that provides to a system of communication the possibility of share information 
-<p>Datagram:
+<p>Datagram: Data packages of most minimal size in a network
 <p>Domain:  
-<p>Host:
-<p>Internet Protocol (IP):
+<p>Host: Device that acts like start and end of a data transfer
+<p>Internet Protocol (IP): Protocol NCO 
 <p>Interface: It refers to a group of components that are able to communicate with each other in different levels for give different functionalities to a system
-<p>Port: 
+<p>Port: Interface through which different data can be sent and received
 <p>Topology: Geometric pattern formed by the connections between devices into a network 
-<p>Transmission Control Protocol (TCP):
-<p>User Datagram Protocol (UDP): 
+<p>Transmission Control Protocol (TCP): It is a network protocol that guarantee the arrived of packages 
+<p>User Datagram Protocol (UDP): It is a network protocol that does n´t guarantee the arrived of packages, although is faster than TCP
 
 <b><H3>Bibliographic references</H3>
