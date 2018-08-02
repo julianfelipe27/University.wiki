@@ -82,3 +82,5 @@ which covers a series of concepts that you have probably heard, for example:
 <p>Topology: Geometric pattern formed by the connections between devices into a network 
 <p>Transmission Control Protocol (TCP):
 <p>User Datagram Protocol (UDP): 
+
+<b><H3>Bibliographic references</H3>
