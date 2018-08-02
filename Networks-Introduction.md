@@ -56,14 +56,21 @@
 <p>Nodes: It can represented by different ways of hardware, for example, computers, printers, routers etc.  
 <p>Links: It are related to the way in which nodes manage to communicate, it can be through cables or wireless signals.
 
-<p>The links are the ones that connect to each of the nodes which can be send and receive information and different virtual resources. Nevertheless certain problems may arise at the moment that a request has place into the network, to avoid this a switch of information should has characteristics like, security, reliability and opportunity.
+<p>The links are the ones that connect to each of the nodes which can be send and receive information and different virtual resources. Nevertheless certain problems may arise at the moment that a request has place into the network, to avoid this a interchange of information should has characteristics like, security, reliability and opportunity.
 
 <p>Networks can be classified by their operation in two, point by point or based on a server.  
 
-<p><p><H1>Inter-Networks</H1>
-
 <p><p><H1>More information about networks</H1>
 
+<p>Networks can make connections to different networks anywhere, in a process know it like internetworking, 
+which covers a series of concepts that you have probably heard, for example:
+
+<p>Protocols: Rules and procedures to communicate, equivalent to communication protocols (IP, UDP, TCP etc.).
+<p>Reference Model: It is one that allows defining the scope and architecture of a system (OSI Picture 5).
+
+![Picture 5](https://github.com/julianfelipe27/University/blob/master/Networks/OSI_Model_v1.svg.png)
+<p><H6>Picture 5</H6>
+   
 <b><H3>Important Definitions</H3></b>
 <p>Communication Protocol: Rules that provides to a system of communication the possibility of share information 
 <p>Datagram:
