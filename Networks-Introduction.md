@@ -8,7 +8,8 @@
 
 <p>We can appreciate them in Picture 1 
 
-
+![Picture 1](https://github.com/julianfelipe27/University/blob/master/Networks/Cmap-4%20(1).jpg)
+<p><H6>Picture 1</H6>
 <p>There are some components and characteristics that are common in whatever network like:
 
 <p>Client: Who has access to sharing resources by a server in a network 
