@@ -34,7 +34,7 @@
 <p>Star: Devices are connected to a principal device called "concentrator" where the transmissions go trought (Picture 3)
 
 ![Picture 3](https://github.com/julianfelipe27/University/blob/master/Networks/Star.png)
-<p><H6>Picture 3</H6>
+<p><H6>            Picture 3</H6>
 
 <p>Ring: Involves all nodes in the transmision of requests and messages (Picture 4)
 
