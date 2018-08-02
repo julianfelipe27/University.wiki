@@ -29,7 +29,7 @@
 <p><p>We can see that exist different tipologies of a network:
 <p>Bus: This has a principal segment where all devices are connected (Picture 2)
 
-![Picture 1](https://github.com/julianfelipe27/University/blob/master/Networks/Bus.jpg)
+![Picture 2](https://github.com/julianfelipe27/University/blob/master/Networks/Bus.jpg)
 
 <p>Star:Devices are connected to a principal device called "concentrator" where the transmissions go trought (Picture 3)
 
