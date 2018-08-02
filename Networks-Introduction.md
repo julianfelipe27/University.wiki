@@ -31,7 +31,7 @@
 
 ![Picture 2](https://github.com/julianfelipe27/University/blob/master/Networks/Hbus.jpg)
 
-<p>Star:Devices are connected to a principal device called "concentrator" where the transmissions go trought (Picture 3)
+<p>Star: Devices are connected to a principal device called "concentrator" where the transmissions go trought (Picture 3)
 
 ![Picture 3](https://github.com/julianfelipe27/University/blob/master/Networks/Star.png)
 
