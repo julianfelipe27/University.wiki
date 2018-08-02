@@ -16,7 +16,7 @@
    
 <p><p><H1>Network's elements</H1>
 
-<p>We can appreaciate them in Picture 1 
+<p>We can appreciate them in Picture 1 
 
 
 <p>There are some components and characteristics that are common in whatever network like:
