@@ -49,7 +49,7 @@
 <p><H6>Picture 4</H6>
 
 
-<p><p><H1>How works a network?</H1>
+<p><p><H1>¿How to works a network?</H1>
 
 
 <p>For the operation of a network there must be a couple of important elements that allow the communication of the devices present in it, such as:
@@ -70,7 +70,7 @@ which covers a series of concepts that you have probably heard, for example:
 <p>Reference Model: It is one that allows defining the scope and architecture of a system (OSI Picture 5).
 
 <p><H2>¿How to works a protocol?</H2>
-![Picture 6](https://github.com/julianfelipe27/University/blob/master/Networks/Cmap-5.jpg)
+![](https://github.com/julianfelipe27/University/blob/master/Networks/Cmap-5.jpg)
 <p><H6>Picture 6</H6>
 
 <p>Network based on levels refers to the network is divided into some levels in which communication and exchange of information is treated in different ways to understand in a better way how works a network. 
