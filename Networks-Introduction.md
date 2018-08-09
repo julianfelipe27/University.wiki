@@ -111,7 +111,8 @@ The communication between the OSI levels is level to level by the receptor and t
 <p>Communication Protocol: Rules that provides to a system of communication the possibility of share information 
 <p>Datagram: Data packages of most minimal size in a network
 <p>Domain Name System: System or Protocol that is able to translate hostnames into IP numbers 
-<p>Host: Device or system that acts like start and end of a data transfer
+<p>File Transfer Protocol (FTP): Protocol that searches transfer data in a reliable and efficient way
+<p>Host: Device or system that acts like a node in a network
 <p>Internet Protocol (IP): Protocol NCO that allows release a packet from a source to a destination
 <p>Interface: It refers to a group of components that are able to communicate with each other in different levels for give different functionalities to a system
 <p>Port: Interface through which different data can be sent and received
