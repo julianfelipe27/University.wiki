@@ -74,6 +74,7 @@ which covers a series of concepts that you have probably heard, for example:
 ![Picture 5](https://github.com/julianfelipe27/University/blob/master/Networks/OSI_Model_v1.svg.png)
 <p><H6>Picture 5</H6>
    
+The communication between the OSI levels is level to level by the receptor and the transmitter
 <b><H3>Important Definitions</H3></b>
 <p>Communication Protocol: Rules that provides to a system of communication the possibility of share information 
 <p>Datagram: Data packages of most minimal size in a network
