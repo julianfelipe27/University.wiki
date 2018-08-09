@@ -69,6 +69,10 @@ which covers a series of concepts that you have probably heard, for example:
 <p>Protocols: Rules and procedures to communicate, equivalent to communication protocols (IP, UDP, TCP etc.).
 <p>Reference Model: It is one that allows defining the scope and architecture of a system (OSI Picture 5).
 
+<p><H2>¿How to works a protocol?</H2>
+![Picture 6](https://github.com/julianfelipe27/University/blob/master/Networks/Cmap-5.jpg)
+<p><H6>Picture 6</H6>
+
 <p>Network based on levels refers to the network is divided into some levels in which communication and exchange of information is treated in different ways to understand in a better way how works a network. 
 
 ![Picture 5](https://github.com/julianfelipe27/University/blob/master/Networks/OSI_Model_v1.svg.png)
