@@ -89,7 +89,7 @@ which covers a series of concepts that you have probably heard, for example:
 The communication between the OSI levels is level to level by the receptor and the transmitter
 
 <p><b>Physical level</b>
-<p> It is the first level of OSI Model, it establish the physical circuit for the informatioon is able to move through it. The unit information that is managed are the bits.
+<p> It is the first level of OSI Model, it establish the physical circuit for the information is able to move through it. The unit information that is managed are the bits.
 <p><b>Data link level</b>
 <p>It is the second level of OSI, it is responsible for providing an error-free transmission and access to the communications medium. The unit information that is managed are the frames
 <p><b>Network level</b>
