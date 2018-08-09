@@ -79,7 +79,7 @@ which covers a series of concepts that you have probably heard, for example:
 <p>Datagram: Data packages of most minimal size in a network
 <p>Domain Name System: System or Protocol that is able to translate hostnames into IP numbers 
 <p>Host: Device or system that acts like start and end of a data transfer
-<p>Internet Protocol (IP): Protocol NCO 
+<p>Internet Protocol (IP): Protocol NCO that allows release a packet from a source to a destination
 <p>Interface: It refers to a group of components that are able to communicate with each other in different levels for give different functionalities to a system
 <p>Port: Interface through which different data can be sent and received
 <p>Topology: Geometric pattern formed by the connections between devices into a network 
