@@ -78,13 +78,22 @@ The communication between the OSI levels is level to level by the receptor and t
 
 <p><b>Physical level</b>
 <p> It is the first level of OSI Model, it establish the physical circuit for the informatioon is able to move through it. The unit information that is managed are the bits.
-<p><b>Physical level</b>
-<p><b>Physical level</b>
-<p><b>Physical level</b>
-<p><b>Physical level</b>
-<p><b>Physical level</b>
-<p><b>Physical level</b>
+<p><b>Data link level</b>
+<p>It is the second level of OSI, it is responsible for providing an error-free transmission and access to the communications medium. The unit information that is managed are the frames
+<p><b>Network level</b>
+<p>It is the third level of OSI, it is responsible for the addressing of messages and the conversion of addresses and logical names to physical addresses. The unit information that is managed are the datagrams.
+<p><b>Transport level</b>
+<p>It is the fourth level of OSI, its main responsibility is to establish, control and release transport connections, which are end-to-end connections between communication systems. The unit information that is managed are the packets or segments.
+ 
+<p><b>Session level</b>
+<p>It is the fifth level of OSI, at this level it is established and ended the communication relation in a ordered way, it is known like session management service.
+
+<p><b>Presentation level</b>
+<p>It is the second last level of OSI model, the main characteristic of this level is that it controls the format data. Also translation of data between a networking service and an application; including character encoding, data compression and encryption/decryption.
+<p><b>Application level</b>
+<p>It is the last leve in OSI model, it is the only one which can interact with the user. It responsible for carrying  the network services to the final user.
 <b><H3>Important Definitions</H3></b>
+
 <p>Communication Protocol: Rules that provides to a system of communication the possibility of share information 
 <p>Datagram: Data packages of most minimal size in a network
 <p>Domain Name System: System or Protocol that is able to translate hostnames into IP numbers 
