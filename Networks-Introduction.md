@@ -108,6 +108,8 @@ The communication between the OSI levels is level to level by the receptor and t
 <p>It is the second last level of OSI model, the main characteristic of this level is that it controls the format data. Also translation of data between a networking service and an application; including character encoding, data compression and encryption/decryption.
 <p><b>Application level</b>
 <p>It is the last leve in OSI model, it is the only one which can interact with the user. It responsible for carrying  the network services to the final user.
+
+<p><H1>About Internet</H1>
 <p style="color:#FF0000";><H3>Important Definitions</H3></p>
 
 <p>Communication Protocol: Rules that provides to a system of communication the possibility of share information 
