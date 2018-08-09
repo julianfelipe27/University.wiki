@@ -109,7 +109,15 @@ The communication between the OSI levels is level to level by the receptor and t
 <p><b>Application level</b>
 <p>It is the last leve in OSI model, it is the only one which can interact with the user. It responsible for carrying  the network services to the final user.
 
-<p><H1>About Internet</H1>
+<p><H1>About the Internet</H1>
+<p>It is a big communication network that use the TCP/IP protocol for data transport. One of the most important service that it provides is the WWW (World Wide Web) that allows the perfmonce of queries to hipertext files. 
+
+<p><H2>¿What is a Firewall?</H2>
+<p>It is a part of a network that is responsible of block the unauthorized access to it. For example it can control the access of people that has access to Internet for security.
+
+![](https://github.com/julianfelipe27/University/blob/master/Networks/Firewall.png)
+
+<p><H2>¿What is a Proxy Server</H2>
 <p style="color:#FF0000";><H3>Important Definitions</H3></p>
 
 <p>Communication Protocol: Rules that provides to a system of communication the possibility of share information 
