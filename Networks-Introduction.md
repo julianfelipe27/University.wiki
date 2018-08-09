@@ -76,12 +76,14 @@ which covers a series of concepts that you have probably heard, for example:
    
 The communication between the OSI levels is level to level by the receptor and the transmitter
 
-<b>Physical level</b>
-<b>Physical level</b>
-<b>Physical level</b>
-<b>Physical level</b>
-<b>Physical level</b>
-<b>Physical level</b>
+<p><b>Physical level</b>
+<p> It is the first level of OSI Model, it establish the physical circuit for the informatioon is able to move through it. The unit information that is managed are the bits.
+<p><b>Physical level</b>
+<p><b>Physical level</b>
+<p><b>Physical level</b>
+<p><b>Physical level</b>
+<p><b>Physical level</b>
+<p><b>Physical level</b>
 <b><H3>Important Definitions</H3></b>
 <p>Communication Protocol: Rules that provides to a system of communication the possibility of share information 
 <p>Datagram: Data packages of most minimal size in a network
