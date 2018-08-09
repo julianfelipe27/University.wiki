@@ -61,6 +61,8 @@
 
 <p>Networks can be classified by their operation in two, point by point or based on a server.  
 
+![Picture 7](https://github.com/julianfelipe27/University/blob/master/Networks/Cmap-6.jpg)
+
 <p><p><H1>More information about networks</H1>
 
 <p>Networks can make connections to different networks anywhere, in a process know it like internetworking, 
