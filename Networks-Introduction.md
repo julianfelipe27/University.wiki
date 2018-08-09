@@ -117,7 +117,9 @@ The communication between the OSI levels is level to level by the receptor and t
 
 ![](https://github.com/julianfelipe27/University/blob/master/Networks/Firewall.png)
 
-<p><H2>¿What is a Proxy Server</H2>
+<p><H2>¿What is a Proxy Server?</H2>
+It is a server that acts as an intermediary in the interchange of informantion between another server and a client, acting like a extra server that receive the petition of the client and it returns a response made by the original server.
+
 <p style="color:#FF0000";><H3>Important Definitions</H3></p>
 
 <p>Communication Protocol: Rules that provides to a system of communication the possibility of share information 
