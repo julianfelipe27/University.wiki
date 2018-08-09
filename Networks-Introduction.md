@@ -73,7 +73,7 @@ which covers a series of concepts that you have probably heard, for example:
 
 ![Picture 6](https://github.com/julianfelipe27/University/blob/master/Networks/Cmap-5.jpg)
 
-
+<p><H2>Networks based on levels</H2>
 <p>Network based on levels refers to the network is divided into some levels in which communication and exchange of information is treated in different ways to understand in a better way how works a network. 
 
 ![Picture 5](https://github.com/julianfelipe27/University/blob/master/Networks/OSI_Model_v1.svg.png)
