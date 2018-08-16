@@ -148,7 +148,7 @@ The management of IP directions is based in an old scheme called Classful Addres
 <p>Transmission Control Protocol (TCP): It is a network protocol on transport level that guarantee the arrived of packages. 
 <p>User Datagram Protocol (UDP): It is a network protocol of the transport level that doesn´t guarantee the arrived of packages, although is faster than TCP.
 
-<p style="color:#FF0000";><H3>Java Classes that provides network functions</H3></p>
+<p style="color:#FF0000";><H3>Java Classes that provides network functions (And Methods)</H3></p>
 
 <p>InetAdress: It is the class that is used for the IP management, it is not necessary for the programmer to be responsible for the management of the network level-
 
