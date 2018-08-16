@@ -121,18 +121,23 @@ The communication between the OSI levels is level to level by the receptor and t
 It is a server that acts as an intermediary in the interchange of informantion between another server and a client, acting like a extra server that receive the petition of the client and it returns a response made by the original server.
 
 <p><H2>IP Direction</H2>
+It is a numbers serie through which a device is able to identify self in a network, for example a router has an IP direction that uses to connect to Internet, it is necessary for the communication and the localization of a device in the network.
 <p style="color:#FF0000";><H3>Important Definitions</H3></p>
 
-<p>Communication Protocol: Rules that provides to a system of communication the possibility of share information 
-<p>Datagram: Data packages of most minimal size in a network
-<p>Domain Name System: System or Protocol that is able to translate hostnames into IP numbers   
-<p>File Transfer Protocol (FTP): Protocol that searches transfer data in a reliable and efficient way
-<p>Host: Device or system that acts like a node in a network
-<p><a id="#1">Internet</a> Protocol (IP): Protocol NCO that allows release a packet from a source to a destination
-<p>Interface: It refers to a group of components that are able to communicate with each other in different levels for give different functionalities to a system
-<p>Port: Interface through which different data can be sent and received
-<p>Topology: Geometric pattern formed by the connections between devices into a network 
-<p>Transmission Control Protocol (TCP): It is a network protocol on transport level that guarantee the arrived of packages 
-<p>User Datagram Protocol (UDP): It is a network protocol of the transport level that doesn´t guarantee the arrived of packages, although is faster than TCP
+<p>Communication Protocol: Rules that provides to a system of communication the possibility of share information.
+<p>Datagram: Data packages of most minimal size in a network.
+<p>Domain Name System: System or Protocol that is able to translate hostnames into IP numbers .
+<p>File Transfer Protocol (FTP): Protocol that searches transfer data in a reliable and efficient way.
+<p>Host: Device or system that acts like a node in a network.
+<p><a id="#1">Internet</a> Protocol (IP): Protocol NCO that allows release a packet from a source to a destination.
+<p>Interface: It refers to a group of components that are able to communicate with each other in different levels for give different functionalities to a system.
+<p>Port: Interface through which different data can be sent and received.
+<p>Topology: Geometric pattern formed by the connections between devices into a network.
+<p>Transmission Control Protocol (TCP): It is a network protocol on transport level that guarantee the arrived of packages. 
+<p>User Datagram Protocol (UDP): It is a network protocol of the transport level that doesn´t guarantee the arrived of packages, although is faster than TCP.
+
+<p style="color:#FF0000";><H3>Java Classes that provides network functions</H3></p>
+
+<p>InetAdress: It is the class that is used for the IP management, it is not necessary for the programmer to be responsible for the management of the network level-
 
 <b><H3>Bibliographic references</H3>
