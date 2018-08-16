@@ -68,7 +68,7 @@
 <p>Networks can make connections to different networks anywhere, in a process know it like internetworking, 
 which covers a series of concepts that you have probably heard, for example:
 
-<p>Protocols: Rules and procedures to communicate, equivalent to communication protocols (IP, UDP, TCP etc.).
+<p>Protocols: Rules and procedures to communicate, equivalent to communication protocols (<a href="marcadorIP">IP</a>, UDP, TCP etc.).
 <p>Reference Model: It is one that allows defining the scope and architecture of a system (OSI Picture 5).
 
 <p><H2>¿How to works a protocol?</H2>
@@ -127,11 +127,11 @@ It is a server that acts as an intermediary in the interchange of informantion b
 <p>Domain Name System: System or Protocol that is able to translate hostnames into IP numbers   
 <p>File Transfer Protocol (FTP): Protocol that searches transfer data in a reliable and efficient way
 <p>Host: Device or system that acts like a node in a network
-<p>Internet Protocol (IP): Protocol NCO that allows release a packet from a source to a destination
+<p><a id="marcadorIP">Internet Protocol (IP): Protocol NCO that allows release a packet from a source to a destination</a>
 <p>Interface: It refers to a group of components that are able to communicate with each other in different levels for give different functionalities to a system
 <p>Port: Interface through which different data can be sent and received
 <p>Topology: Geometric pattern formed by the connections between devices into a network 
-<p>Transmission Control Protocol (TCP): It is a network protocol that guarantee the arrived of packages 
-<p>User Datagram Protocol (UDP): It is a network protocol that does n´t guarantee the arrived of packages, although is faster than TCP
+<p>Transmission Control Protocol (TCP): It is a network protocol on transport level that guarantee the arrived of packages 
+<p>User Datagram Protocol (UDP): It is a network protocol of the transport level that doesn´t guarantee the arrived of packages, although is faster than TCP
 
 <b><H3>Bibliographic references</H3>
