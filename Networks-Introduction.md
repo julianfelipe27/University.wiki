@@ -68,7 +68,7 @@
 <p>Networks can make connections to different networks anywhere, in a process know it like internetworking, 
 which covers a series of concepts that you have probably heard, for example:
 
-<p>Protocols: Rules and procedures to communicate, equivalent to communication protocols (<a href="marcadorIP" target=”self”>IP</a>, UDP, TCP etc.).
+<p>Protocols: Rules and procedures to communicate, equivalent to communication protocols (IP, UDP, TCP etc.).
 <p>Reference Model: It is one that allows defining the scope and architecture of a system (OSI Picture 5).
 
 <p><H2>¿How to works a protocol?</H2>
@@ -79,7 +79,7 @@ which covers a series of concepts that you have probably heard, for example:
 
 <p>-TCP Protocol
 <p>-UDP Protocol
-<p>-IP Protocol
+<p><a href="marcadorIP" target=”self”>-IP Protocol</a>
 <p>-ICMP Protocol
 <p>-TELNET Protocol
 <p>-FTP Protocol
