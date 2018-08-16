@@ -77,12 +77,12 @@ which covers a series of concepts that you have probably heard, for example:
 
 <p>Some examples of protocols could be:
 
-<p>-TCP Protocol
-<p>-UDP Protocol
+<p><a href="Networks-Introduction/#important-definitions" >-TCP Protocol</a>
+<p><a href="Networks-Introduction/#important-definitions" >-UDP Protocol</a>
 <p><a href="Networks-Introduction/#important-definitions" >-IP Protocol</a>
-<p>-ICMP Protocol
-<p>-TELNET Protocol
-<p>-FTP Protocol
+<p><a href="Networks-Introduction/#important-definitions" >-ICMP Protocol</a>
+<p><a href="Networks-Introduction/#important-definitions" >-TELNET Protocol</a>
+<p><a href="Networks-Introduction/#important-definitions" >-FTP Protocol</a>
 
 <p><H2>Networks based on levels</H2>
 <p>Network based on levels refers to the network is divided into some levels in which communication and exchange of information is treated in different ways to understand in a better way how works a network. 
