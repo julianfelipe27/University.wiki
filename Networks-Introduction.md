@@ -133,6 +133,10 @@ The management of IP directions is based in an old scheme called Classful Addres
 <p>C Class (Prefix 24): Is used to small LAN networks - 254 Devices - 2.097.152 Networks (192-223) (It is the most used currently).
 <p>D Class: Multicast communication, betweent hosts into a network.
 <p>E Class: This kind of directions are used for experiments and are available for its general use.                     
+
+<p><H2>What is <a href="Networks-Introduction/#important-definitions">"DNS </a></H2>
+
+
 <p style="color:#FF0000";><H3>Important Definitions</H3></p>
 
 <p>Communication Protocol: Rules that provides to a system of communication the possibility of share information.
