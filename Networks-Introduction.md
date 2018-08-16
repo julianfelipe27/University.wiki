@@ -163,7 +163,7 @@ The management of IP directions is based in an old scheme called Classful Addres
 
 <p style="color:#FF0000";><H3><b>Java Classes that provides network functions (And Methods)</b></H3></p>
 
-<p><b><H4>InetAdress</H4></b>: It is the class that is used for the IP management, it is not necessary for the programmer to be responsible for the management of the network level.
+<p><H4>InetAdress</H4>:It is the class that is used for the IP management, it is not necessary for the programmer to be responsible for the management of the network level.
 
 <p><b>Factory Methods</b>:
 
