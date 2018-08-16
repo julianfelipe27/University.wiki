@@ -134,14 +134,17 @@ The management of IP directions is based in an old scheme called Classful Addres
 <p>D Class: Multicast communication, betweent hosts into a network.
 <p>E Class: This kind of directions are used for experiments and are available for its general use.                     
 
-<p><H2>What is <a href="Networks-Introduction/#important-definitions">"DNS </a></H2>
+<p><H2>What is <a href="Networks-Introduction/#important-definitions">DNS </a></H2>
+<p>It was invented in 1984 that allows to the network users use easy names to remember, instead the IP number. In general terms, DNS is a distribuited database that provides a hierarchical names system to identify the devices in a network.
 
+<p><b>¿How it works?</b>
+ 
 
 <p style="color:#FF0000";><H3>Important Definitions</H3></p>
 
 <p>Communication Protocol: Rules that provides to a system of communication the possibility of share information.
 <p>Datagram: Data packages of most minimal size in a network.
-<p>Domain Name System: System or Protocol that is able to translate hostnames into IP numbers .
+<p>Domain Name System (DNS): System or Protocol that is able to translate hostnames into IP numbers .
 <p>File Transfer Protocol (FTP): Protocol that searches transfer data in a reliable and efficient way.
 <p>Host: Device or system that acts like a node in a network.
 <p><a id="#1">Internet</a> Protocol (IP): Protocol NCO that allows release a packet from a source to a destination.
