@@ -122,6 +122,8 @@ It is a server that acts as an intermediary in the interchange of informantion b
 
 <p><H2>IP Direction</H2>
 It is a numbers serie through which a device is able to identify self in a network, for example a router has an IP direction that uses to connect to Internet, it is necessary for the communication and the localization of a device in the network.
+Actually the fourth version of <a href="Networks-Introduction/#important-definitions" >IP Protocol</a> is the most used by companies, for this the IP number if formed by 32 bits that are organized in octets; each one is represented by its decimal value, in a range between 0-255, just like this:
+<p>198.1.198.215 
 <p style="color:#FF0000";><H3>Important Definitions</H3></p>
 
 <p>Communication Protocol: Rules that provides to a system of communication the possibility of share information.
