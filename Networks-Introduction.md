@@ -124,7 +124,7 @@ It is a server that acts as an intermediary in the interchange of informantion b
 
 <p>Communication Protocol: Rules that provides to a system of communication the possibility of share information 
 <p>Datagram: Data packages of most minimal size in a network
-<p>Domain Name System: System or Protocol that is able to translate IP numbers into hostnames   
+<p>Domain Name System: System or Protocol that is able to translate hostnames into IP numbers   
 <p>File Transfer Protocol (FTP): Protocol that searches transfer data in a reliable and efficient way
 <p>Host: Device or system that acts like a node in a network
 <p>Internet Protocol (IP): Protocol NCO that allows release a packet from a source to a destination
