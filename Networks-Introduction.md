@@ -124,6 +124,15 @@ It is a server that acts as an intermediary in the interchange of informantion b
 It is a numbers serie through which a device is able to identify self in a network, for example a router has an IP direction that uses to connect to Internet, it is necessary for the communication and the localization of a device in the network.
 Actually the fourth version of <a href="Networks-Introduction/#important-definitions" >IP Protocol</a> is the most used by companies, for this the IP number if formed by 32 bits that are organized in octets; each one is represented by its decimal value, in a range between 0-255, just like this:
 <p><b>198.1.198.215</b> 
+<p>
+<p><b>Classes</b></p>
+The management of IP directions is based in an old scheme called Classful Addressing, in which the directions were grouped in FIVE different classes (It's important to know about what is a <a href="Networks-Introduction/#important-definitions" >Network Mask</a>:
+
+<p>A Class (Prefix 8): Is used to networks that have a big group of hosts-  Allows the addressing of 16.777.214 Devices - 127 Networks (1-126).
+<p>B Class (Prefix 16): Is used to medium networks - 65.534 Devices -16.384 Networks (128-191)
+<p>C Class (Prefix 24): Is used to small LAN networks - 254 Devices - 2.097.152 Networks (192-223) (It is the most used currently).
+<p>D Class: Multicast communication, betweent hosts into a network.
+<p>E Class: This kind of directions are used for experiments and are available for its general use.                     
 <p style="color:#FF0000";><H3>Important Definitions</H3></p>
 
 <p>Communication Protocol: Rules that provides to a system of communication the possibility of share information.
@@ -133,6 +142,7 @@ Actually the fourth version of <a href="Networks-Introduction/#important-definit
 <p>Host: Device or system that acts like a node in a network.
 <p><a id="#1">Internet</a> Protocol (IP): Protocol NCO that allows release a packet from a source to a destination.
 <p>Interface: It refers to a group of components that are able to communicate with each other in different levels for give different functionalities to a system.
+<p>Network Mask: IP number that allows to a network know what devices are connected to it, at the same network
 <p>Port: Interface through which different data can be sent and received.
 <p>Topology: Geometric pattern formed by the connections between devices into a network.
 <p>Transmission Control Protocol (TCP): It is a network protocol on transport level that guarantee the arrived of packages. 
