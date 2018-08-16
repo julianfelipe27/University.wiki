@@ -139,6 +139,8 @@ The management of IP directions is based in an old scheme called Classful Addres
 
 <p><b>¿How it works?</b>
  
+![](https://github.com/julianfelipe27/University/blob/master/Networks/dns.png)
+<p><H6>Picture 9</H6>
 
 <p style="color:#FF0000";><H3>Important Definitions</H3></p>
 
