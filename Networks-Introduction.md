@@ -127,7 +127,7 @@ It is a server that acts as an intermediary in the interchange of informantion b
 <p>Domain Name System: System or Protocol that is able to translate hostnames into IP numbers   
 <p>File Transfer Protocol (FTP): Protocol that searches transfer data in a reliable and efficient way
 <p>Host: Device or system that acts like a node in a network
-<p><a id="/1">Internet</a> Protocol (IP): Protocol NCO that allows release a packet from a source to a destination
+<p><a id="#1">Internet</a> Protocol (IP): Protocol NCO that allows release a packet from a source to a destination
 <p>Interface: It refers to a group of components that are able to communicate with each other in different levels for give different functionalities to a system
 <p>Port: Interface through which different data can be sent and received
 <p>Topology: Geometric pattern formed by the connections between devices into a network 
