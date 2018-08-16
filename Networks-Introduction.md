@@ -126,7 +126,7 @@ Actually the fourth version of <a href="Networks-Introduction/#important-definit
 <p><b>198.1.198.215</b> 
 <p>
 <p><b>Classes</b></p>
-The management of IP directions is based in an old scheme called Classful Addressing, in which the directions were grouped in FIVE different classes (It's important to know about what is a <a href="Networks-Introduction/#important-definitions" >Network Mask</a>:
+The management of IP directions is based in an old scheme called Classful Addressing, in which the directions were grouped in FIVE different classes (It's important to know about what is a <a href="Networks-Introduction/#important-definitions" >Network Mask)</a>:
 
 <p>A Class (Prefix 8): Is used to networks that have a big group of hosts-  Allows the addressing of 16.777.214 Devices - 127 Networks (1-126).
 <p>B Class (Prefix 16): Is used to medium networks - 65.534 Devices -16.384 Networks (128-191)
