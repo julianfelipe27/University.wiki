@@ -157,18 +157,35 @@ The management of IP directions is based in an old scheme called Classful Addres
 <p>Interface: It refers to a group of components that are able to communicate with each other in different levels for give different functionalities to a system.
 <p>Network Mask: IP number that allows to a network know what devices are connected to it, at the same network
 <p>Port: Interface through which different data can be sent and received.
+<p>Servers Cluster: It is when many devices with different IP directions are associated to the same DNS. 
 <p>Topology: Geometric pattern formed by the connections between devices into a network.
 <p>Transmission Control Protocol (TCP): It is a network protocol on transport level that guarantee the arrived of packages. 
 <p>User Datagram Protocol (UDP): It is a network protocol of the transport level that doesn´t guarantee the arrived of packages, although is faster than TCP.
 
 <p style="color:#FF0000";><H3><b>Java Classes that provides network functions (And Methods)</b></H3></p>
 
-<p><H4>InetAdress</H4>:It is the class that is used for the IP management, it is not necessary for the programmer to be responsible for the management of the network level.
+<p><H4>InetAdress</H4>
+It is the class that is used for the IP management, it is not necessary for the programmer to be responsible for the management of the network level.
 
 <p><b>Factory Methods</b>:
+The factory methods of a class are static methods that return an instance of the same class.
 
+static InetAdrdres getLocalHost( ) throws UnknownHostException: returns a InetAddress object corresponding to the local machine. It can be simply the loopback direction.
 
+static InetAdrdres getByName(String host) throws UnknownHostException: returns a InetAddress object for the specified host at the parameter host. It can be specified by its name or IP direction.
+ 
+static InetAdrdres[ ] getAllByName(String host) throws UnknownHostException: returns an array of InetAddress objects corresponding to each one of the known IP directions by the specified host name. 
 
+<p><b>No static Methods</b>:
+<p>byte[ ] getAddress( ): returns an array of bytes corresponding to the IP direction represented by this object. (To convert the bytes in decimal values it can use the function 0xff & array[index])
+
+<p>String getHostName( ): returns the name of the host represented by this InetAddress object.
+
+<p>boolean isMulticastAddress( ): allows know if the object represents  a IP direction multicast.
+
+<p>String toString( ): returns a string that contains the given name and its IP direction.
+
+<p>boolean equals(Object otherHost): returns true if the InetAddress object above the method that is invoked has the same IP direction that the other host specified in the parameter. 
 
 
 <b><H3>Bibliographic references</H3>
