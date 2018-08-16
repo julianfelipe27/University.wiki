@@ -79,7 +79,7 @@ which covers a series of concepts that you have probably heard, for example:
 
 <p>-TCP Protocol
 <p>-UDP Protocol
-<p><a href="1" target=”self”>-IP Protocol</a>
+<p><a href="Networks-Introduction/1" >-IP Protocol</a>
 <p>-ICMP Protocol
 <p>-TELNET Protocol
 <p>-FTP Protocol
