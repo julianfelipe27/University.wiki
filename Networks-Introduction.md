@@ -187,5 +187,13 @@ static InetAdrdres[ ] getAllByName(String host) throws UnknownHostException: ret
 
 <p>boolean equals(Object otherHost): returns true if the InetAddress object above the method that is invoked has the same IP direction that the other host specified in the parameter. 
 
+There is a prove with this methods and its outputs (JAVA):
+
+![](https://github.com/julianfelipe27/University/blob/master/Networks/codigo1.PNG)
+
+this code generate the next output
+
+![](https://github.com/julianfelipe27/University/blob/master/Networks/salida1.PNG)
+
 
 <b><H3>Bibliographic references</H3>
