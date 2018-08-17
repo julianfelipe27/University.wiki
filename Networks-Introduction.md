@@ -194,7 +194,7 @@ There is a prove with this methods and its outputs (JAVA):
 ![](https://github.com/julianfelipe27/University/blob/master/Networks/codigo2.PNG)
 
 
-this code generate the next outputs:
+this code generate the next outputs, respectively:
 
 
 
