@@ -191,11 +191,16 @@ There is a prove with this methods and its outputs (JAVA):
 
 ![](https://github.com/julianfelipe27/University/blob/master/Networks/codigo1.PNG)
 
+![](https://github.com/julianfelipe27/University/blob/master/Networks/codigo2.PNG)
+
+
 this code generate the next outputs:
 
 
 
 ![](https://github.com/julianfelipe27/University/blob/master/Networks/salida1.PNG)
+
+![](https://github.com/julianfelipe27/University/blob/master/Networks/output2.PNG)
 
 
 <b><H3>Bibliographic references</H3>
