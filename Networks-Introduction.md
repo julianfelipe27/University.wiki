@@ -209,7 +209,7 @@ The management of IP directions is based in an old scheme called Classful Addres
 <p>To be possible the communication between a server and a client it is important to take on count some elements:
 <p>-Open system: client/server offers to organizations the possibility of deliver the processing and the data through its networks
 <p>-Know the origin and destination of the messages that the client and the server interchange between them (IP)
-<p>-
+<p>-It should be possible
 <p>-
 <p>-
 <p>-
