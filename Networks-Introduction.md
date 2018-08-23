@@ -146,6 +146,34 @@ The management of IP directions is based in an old scheme called Classful Addres
 ![](https://github.com/julianfelipe27/University/blob/master/Networks/f05tk01.jpg)
 <H6>Picture 10</H6>
 
+
+<p><H2>Client/Server</H2>
+<p>It`s a scheme or architecture for the interchange of information in a network, where the client request services and the server is in charge of provides such server. This divides the communication process in:
+<p>-A client, a PC with a GUI
+<p>-A server, where are de databases and applications
+<p>-Server and client get connection through a netwrok, it must be guaranteed
+
+<p><H6>Client process</H6>
+<p> The responsabilities of client process are:
+<p>- GUI Management
+<p>- Data validation
+<p>- Sending requests to the server 
+<p>- Interface between the user and the application
+<p>- Local resources management at the user station
+
+<p><H6>Server process</H6>
+<p>The responsabilities of server process are:
+<p>-Reception of requests
+<p>-Execution of requests
+<p>-Dispatch of request
+
+<p>Examples of Client/Server architecture:
+<p>-Printing servers
+<p>-Files servers
+<p>-Data servers
+<p>-Groupware servers
+<p>-Web servers
+
 <p style="color:#FF0000";><H3>Important Definitions</H3></p>
 
 <p>Communication Protocol: Rules that provides to a system of communication the possibility of share information.
