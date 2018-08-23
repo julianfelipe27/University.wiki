@@ -209,12 +209,21 @@ The management of IP directions is based in an old scheme called Classful Addres
 <p>To be possible the communication between a server and a client it is important to take on count some elements:
 <p>-Open system: client/server offers to organizations the possibility of deliver the processing and the data through its networks
 <p>-Know the origin and destination of the messages that the client and the server interchange between them (IP)
-<p>-It should be possible
-<p>-
-<p>-
-<p>-
+<p>-It should be possible to identify which process is the indicated to receive the sended message
+<p>-It is important to define if the communication that is required should be reliable or not 
+<p>-It is the case that be needed use a protocol, it neccesary to establish a communication channel
+<p>-It should defines if the communication will be only between a client and a server, else if is necessary that the server be able to works concurrently
+ 
 <p><H3>¿What is a port?
+
+<p>It is a number between 0 and 65536 that allows to identify a process in a computer. This numbers help to the message for its correct arrived to the indicated process.
+
+<p>-Universal assignation
+<p>-Dynamic assignation
+
 <p><H3>¿What is a socket?
+
+<p>A socket its a network connector. It is an extreme between a communication link between 2 programs that are executing in the network. It is associated with a port number, for that TCP or UDP can identify the application where the data have been sended. An application create a socket when specifies  three elements: IP of the machine, the port that the application uses, and the kind of service (UDP or TCP)
 
 <p style="color:#FF0000";><H3>Important Definitions</H3></p>
 
@@ -271,6 +280,32 @@ this code generate the next outputs, respectively:
 ![](https://github.com/julianfelipe27/University/blob/master/Networks/salida1.PNG)
 
 ![](https://github.com/julianfelipe27/University/blob/master/Networks/output2.PNG)
+
+<p><H4>Socket Class</H4>
+
+<p>This class is designed to communicate with a server and allows start the interchange protocol of information
+
+<p><H3>Constructors</H3>
+
+<p>Socket( String machine, int portnumber): throws IOException
+<p>Socket( InetAdress direction, int portnumber): throws IOException
+<p>Socket( String machine, int portnumber, InetAdress localDirection, int localPort): throws IOException
+<p>Socket( InetAdress direction, int portnumber, InetAdress localDirection, int localPort): throws IOException
+
+<p><H3>Instance Methods</H3>
+
+<p>InputStream getInputStream(): throws IOException
+<p>OutputStream getOutputStream(): throws IOException
+<p>void close(): throws IOException
+<p>InetAdress getInetAdress() 
+<p>int getPort() 
+<p>InetAdress getLocalAdress()
+<p>int getLocalPort()
+<p>String toString() 
+ 
+<p><H4>Server Socket Class</H4>
+
+This class is designed to listen and wait util the clients get connection, for provides the services that they require inmediattely
 
 
 <b><H3>Bibliographic references</H3>
