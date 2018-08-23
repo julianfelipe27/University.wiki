@@ -174,6 +174,13 @@ The management of IP directions is based in an old scheme called Classful Addres
 <p>-Groupware servers
 <p>-Web servers
 
+<p><H5>Client-Server architecture kinds</H5>
+
+<p><H6>Two levels architecture</H6>
+<p><H6>Three levels architecture</H6>
+<p><H6>n-levels architecture</H6>
+
+
 <p style="color:#FF0000";><H3>Important Definitions</H3></p>
 
 <p>Communication Protocol: Rules that provides to a system of communication the possibility of share information.
