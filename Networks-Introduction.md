@@ -193,7 +193,18 @@ The management of IP directions is based in an old scheme called Classful Addres
 <p>-Returns the response to the client
 <p><H6>n-tiers architecture</H6>
 
+<p>For this case, the services that the client requires are spread in various servers, which that could be directly accesed or through another server, at this moment it doesn't act like server, it's a client of the other server
 
+<p><H5>Advantages and disadvantages of client/server architecture</H5>
+<p><H6>Advantages:</H6>
+<p>-Open system: client/server offers to organizations the possibility of deliver the processing and the data through its networks
+<p>-Heterogeneity: client/server allows the localization and selection of compute resources according with the user needs
+<p>-Interoperability: the key components of the system work together
+<p>-Scalability: whatever key element could be repacling when it is necessary that the processing increase or decrease
+<p>-Adaptability: it could be adapted a new technology to the system
+<p><H6>Disadvantages:</H6>
+<p>-It could be that this architecture doesn't be the correct solution for a kind of application
+<p>-It generate unexpected costs, it could be that the systems be most expensive to operate, different to others.
 <p style="color:#FF0000";><H3>Important Definitions</H3></p>
 
 <p>Communication Protocol: Rules that provides to a system of communication the possibility of share information.
