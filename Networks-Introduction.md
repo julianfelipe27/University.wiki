@@ -174,18 +174,31 @@ The management of IP directions is based in an old scheme called Classful Addres
 <p>-Groupware servers
 <p>-Web servers
 
-<p><H5>Client-Server architecture kinds</H5>
+<p><H4>Client-Server architecture kinds</H4>
 
-<p><H6>Two levels architecture</H6>
-<p><H6>Three levels architecture</H6>
-<p><H6>n-levels architecture</H6>
+<p><H6>Two tiers architecture</H6>
+<p>The client process do a direct communication with the server process. Consist of 2 computers 
+<p>It divides in 2 software entities or levels: Application client code and Database server
+
+![](https://github.com/julianfelipe27/University/blob/master/Networks/cs-images-2-tier.gif)
+
+<p><H6>Three tiers architecture</H6>
+<p>This introduce an agent between both process, and it divides in three entities: Presentation layer, Funcionality layer, Data logic layer
+
+![](https://github.com/julianfelipe27/University/blob/master/Networks/cs-images-3-tier.gif)
+<p>The functions of the agent are the next: 
+<p>-Acts like monitor of the request amount, limiting it
+<p>-Transports requests to the servers
+<p>-Collect results
+<p>-Returns the response to the client
+<p><H6>n-tiers architecture</H6>
 
 
 <p style="color:#FF0000";><H3>Important Definitions</H3></p>
 
 <p>Communication Protocol: Rules that provides to a system of communication the possibility of share information.
 <p>Datagram: Data packages of most minimal size in a network.
-<p>Domain Name System (DNS): System or Protocol that is able to translate hostnames into IP numbers .
+<p>Domain Name System (DNS): System or Protocol that is able to translate hostnames into IP numbers.
 <p>File Transfer Protocol (FTP): Protocol that searches transfer data in a reliable and efficient way.
 <p>Host: Device or system that acts like a node in a network.
 <p><a id="#1">Internet</a> Protocol (IP): Protocol NCO that allows release a packet from a source to a destination.
