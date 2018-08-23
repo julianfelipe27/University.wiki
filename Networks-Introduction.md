@@ -205,6 +205,17 @@ The management of IP directions is based in an old scheme called Classful Addres
 <p><H6>Disadvantages:</H6>
 <p>-It could be that this architecture doesn't be the correct solution for a kind of application
 <p>-It generate unexpected costs, it could be that the systems be most expensive to operate, different to others.
+<p><H2>Client/Server interaction
+<p>To be possible the communication between a server and a client it is important to take on count some elements:
+<p>-Open system: client/server offers to organizations the possibility of deliver the processing and the data through its networks
+<p>-Know the origin and destination of the messages that the client and the server interchange between them (IP)
+<p>-
+<p>-
+<p>-
+<p>-
+<p><H3>¿What is a port?
+<p><H3>¿What is a socket?
+
 <p style="color:#FF0000";><H3>Important Definitions</H3></p>
 
 <p>Communication Protocol: Rules that provides to a system of communication the possibility of share information.
