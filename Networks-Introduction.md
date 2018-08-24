@@ -99,21 +99,36 @@ The communication between the OSI levels is level to level by the receptor and t
 <p>It is exist different systems of transmission, for example:
 <p>-Guided (copper cable, optical fiber)
 
-<p>The coaxitial cable is a media transmission that has a better armor and bandwidth that can cover greater distances
+<p><b>The coaxitial cable</b> 
+<p>It is a media transmission that has a better armor and bandwidth that can cover greater distances
 
 ![](https://github.com/julianfelipe27/University/blob/master/Networks/coaxconstr.jpg)
 
-<p>Media magnetics
+<p><b>Media magnetics</b>
 
-<p>The optical fiber 
+One of the most common ways to transport data from one computer to another is to store them on tape
+magnetic or removable media (for example, rewritable DVDs), physically transporting the tape or
+Discs to the target machine and read them again.
 
-Fiber optic is used for long distance transmission in backbone networks, LAN networks
+<p><b>Twisted pair</b>
+
+<p>A twisted pair consists of two insulated copper wires, so
+Overall, 1 mm thick. The cables are twisted in a helical shape, just like a molecule
+of DNA. The braiding is due to the fact that the cables are parallel to a simple antenna. When they are braided
+the cables, the waves of different cables are canceled and the cable radiates less effectively. For the
+In general, a signal is transmitted as the difference in voltage between the two wires in the pair
+
+
+
+<p><b>The optical fiber</b> 
+
+<p>Fiber optic is used for long distance transmission in backbone networks, LAN networks
 of high speed (although until now copper has always been able to catch up) and access to the Internet
 high speed as FTTH (Fiber for Home, from English Fiber To The Home). A transmission system
 It has three key components: the light source, the transmission medium and the detector.
 
-
 <p>-Wireless (terrestral radio)
+
 <p>-Satellite 
 <p><b>Data link level</b>
 <p>It is the second level of OSI, it is responsible for providing an error-free transmission and access to the communications medium. The unit information that is managed are the frames
