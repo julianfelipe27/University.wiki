@@ -118,7 +118,7 @@ of DNA. The braiding is due to the fact that the cables are parallel to a simple
 the cables, the waves of different cables are canceled and the cable radiates less effectively. For the
 In general, a signal is transmitted as the difference in voltage between the two wires in the pair
 
-
+![](https://github.com/julianfelipe27/University/blob/master/Networks/twisted%20pair.jpg)
 
 <p><b>The optical fiber</b> 
 
