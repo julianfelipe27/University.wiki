@@ -93,7 +93,28 @@ which covers a series of concepts that you have probably heard, for example:
 The communication between the OSI levels is level to level by the receptor and the transmitter
 
 <p><b>Physical level</b>
-<p> It is the first level of OSI Model, it establish the physical circuit for the information is able to move through it. The unit information that is managed are the bits.
+<p> It is the first level of OSI Model, it establish the physical circuit for the information is able to move through it. The unit information that is managed are the bits. The information that could be  sended through a physical channel is limited.
+
+<p><H5>Some media transmission</H5>
+<p>It is exist different systems of transmission, for example:
+<p>-Guided (copper cable, optical fiber)
+
+<p>The coaxitial cable is a media transmission that has a better armor and bandwidth that can cover greater distances
+
+![](https://github.com/julianfelipe27/University/blob/master/Networks/coaxconstr.jpg)
+
+<p>Media magnetics
+
+<p>The optical fiber 
+
+Fiber optic is used for long distance transmission in backbone networks, LAN networks
+of high speed (although until now copper has always been able to catch up) and access to the Internet
+high speed as FTTH (Fiber for Home, from English Fiber To The Home). A transmission system
+It has three key components: the light source, the transmission medium and the detector.
+
+
+<p>-Wireless (terrestral radio)
+<p>-Satellite 
 <p><b>Data link level</b>
 <p>It is the second level of OSI, it is responsible for providing an error-free transmission and access to the communications medium. The unit information that is managed are the frames
 <p><b>Network level</b>
@@ -224,6 +245,8 @@ The management of IP directions is based in an old scheme called Classful Addres
 <p><H3>¿What is a socket?
 
 <p>A socket its a network connector. It is an extreme between a communication link between 2 programs that are executing in the network. It is associated with a port number, for that TCP or UDP can identify the application where the data have been sended. An application create a socket when specifies  three elements: IP of the machine, the port that the application uses, and the kind of service (UDP or TCP)
+
+<p><H3>
 
 <p style="color:#FF0000";><H3>Important Definitions</H3></p>
 
