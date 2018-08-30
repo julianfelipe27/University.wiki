@@ -146,6 +146,30 @@ high speed as FTTH (Fiber To The Home). An optical transmission system has three
 
 <p><H5>Radiotransmission</H5>
 
+This waves are simply of generate, they could travel with a high speed and penetrate buildings. Also they could travel in whatever direction. If there are low frequencies then the waves can be pass obstacles easier, althought they lose power (loss of trajectory). High frequencies do that the waves bounce with obstacles, then the power is less.
+
+![](https://github.com/julianfelipe27/University/blob/master/Networks/radiotransmision.jpg)
+
+<p><H5>Microwave transmission</H5>
+
+<p>Above 100 MHz, the waves travel in a straight line and, as a consequence, can focus on a narrow beam. Because the waves travel in a straight line it is necessary that the towers are aligned, if they are too separated it is necessary the use of repeaters. This waves can not penetrate buildings in a right way. (Fade by multi trajectories)
+<p>Uses:
+<p>-Telephonic connections
+<p>-TV distribution
+<p>-etc.
+
+<p><H5>Infrared transmission</H5>
+
+<p>They are used for the short scope communication, example:
+<p>-TV remote control
+<p>-Video recorders
+
+<p>This waves do not penetrate solid objects.
+
+<p><H5>Transmission by light waves</H5>
+
+![](https://github.com/julianfelipe27/University/blob/master/Networks/light%20waves.PNG)
+
 <p>-Satellite 
 <p><b>Data link level</b>
 <p>It is the second level of OSI, it is responsible for providing an error-free transmission and access to the communications medium. The unit information that is managed are the frames
