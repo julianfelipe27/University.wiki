@@ -121,18 +121,30 @@ In general, a signal is transmitted as the difference in voltage between the two
 ![](https://github.com/julianfelipe27/University/blob/master/Networks/twisted%20pair.jpg)
 
 <p><b>Electric lines</b>
-<p> This lines transport energy to houses and they are distributed by the cabling inside a house toward the electric outlets.
+<p> This lines transport energy to houses and they are distributed by the cabling inside a house toward the electric outlets. The electric cabling was designed to distribute electric signal, therefore it is difficult to think in a network connected by this transmission media. The electric signal that are sended to the cabling are of 50 Hz to 60 Hz, then the cable attenuate all the other signals.
 
 ![](https://github.com/julianfelipe27/University/blob/master/Networks/electric%20%20lines.PNG)
 
 <p><b>The optical fiber</b> 
 
-<p>Fiber optic is used for long distance transmission in backbone networks, LAN networks
+<p>It other transmission media
+<p> Fiber optic is used for long distance transmission in backbone networks, LAN networks
 of high speed (although until now copper has always been able to catch up) and access to the Internet
-high speed as FTTH (Fiber for Home, from English Fiber To The Home). A transmission system
-It has three key components: the light source, the transmission medium and the detector.
+high speed as FTTH (Fiber To The Home). An optical transmission system has three key components: the light source, the transmission medium and the detector. This system would have some light rays missing if it does not exist a physical fundament.
+-Multimode fiber
+-Monomodo fiber
 
+<p><H5>Fiber cables</H5>
+<p>They are similars to coaxial cables, except in the twisted
+
+![](https://github.com/julianfelipe27/University/blob/master/Networks/fiber%20cables.PNG)
+
+![](https://github.com/julianfelipe27/University/blob/master/Networks/Fibreoptic.jpg)
 <p>-Wireless (terrestral radio)
+
+<p>Whatever wireless connection is based in the foundament of electromagnetic spectrum.
+
+<p><H5>Radiotransmission</H5>
 
 <p>-Satellite 
 <p><b>Data link level</b>
