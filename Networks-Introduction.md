@@ -120,6 +120,11 @@ In general, a signal is transmitted as the difference in voltage between the two
 
 ![](https://github.com/julianfelipe27/University/blob/master/Networks/twisted%20pair.jpg)
 
+<p><b>Electric lines</b>
+<p> This lines transport energy to houses and they are distributed by the cabling inside a house toward the electric outlets.
+
+![](https://github.com/julianfelipe27/University/blob/master/Networks/electric%20%20lines.PNG)
+
 <p><b>The optical fiber</b> 
 
 <p>Fiber optic is used for long distance transmission in backbone networks, LAN networks
