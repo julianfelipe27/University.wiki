@@ -176,6 +176,11 @@ This waves are simply of generate, they could travel with a high speed and penet
 
 <p><H6>Bridges</H6>
 
+<p>Bridges are devices located in this level that help to the redirection of the frames. They are used to for connect LAN networks. Reason of its uses:
+<p>Corporations sometimes have LAN networks that work independently by departaments, then probably can arise the need of
+interchange a resource or something with other LAN network, bridges are very useful for this.
+<p>Other issue can be the distance between buildings, then each build has its own LAN network and it is cheaper.
+<p>   
 
 <p><b>Network level</b>
 <p>It is the third level of OSI, it is responsible for the addressing of messages and the conversion of addresses and logical names to physical addresses. The unit information that is managed are the datagrams.
