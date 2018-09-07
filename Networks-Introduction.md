@@ -173,6 +173,10 @@ This waves are simply of generate, they could travel with a high speed and penet
 <p>-Satellite 
 <p><b>Data link level</b>
 <p>It is the second level of OSI, it is responsible for providing an error-free transmission and access to the communications medium. The unit information that is managed are the frames
+
+<p><H6>Bridges</H6>
+
+
 <p><b>Network level</b>
 <p>It is the third level of OSI, it is responsible for the addressing of messages and the conversion of addresses and logical names to physical addresses. The unit information that is managed are the datagrams.
 <p><b>Transport level</b>
