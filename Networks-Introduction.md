@@ -92,6 +92,8 @@ they pass to the TCP entity, which reconstructs the original byte streams.
 Go in both directions at the same time. Point to point means that each connection has exactly
 two terminal points. TCP does not support multicasting or broadcasting.
 
+![](https://github.com/julianfelipe27/University/blob/master/Networks/Captura2.PNG)
+
 <p><a href="Networks-Introduction/#important-definitions" >-UDP Protocol</a>
 <p><a href="Networks-Introduction/#important-definitions" >-IP Protocol</a>
 <p><a href="Networks-Introduction/#important-definitions" >-ICMP Protocol</a>
