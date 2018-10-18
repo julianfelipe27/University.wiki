@@ -86,8 +86,8 @@ to adjust them at one time. Ethernet with the IP and TCP headers), and send each
 independent IP datagram. When data containing TCP data reaches a machine, it
 they pass to the TCP entity, which reconstructs the original byte streams.
 <p><H1>TCP Service</H1>
-![](https://github.com/julianfelipe27/University/blob/master/Networks/Captura.PNG)
 
+![](https://github.com/julianfelipe27/University/blob/master/Networks/Captura.PNG)
 
 <p><a href="Networks-Introduction/#important-definitions" >-UDP Protocol</a>
 <p><a href="Networks-Introduction/#important-definitions" >-IP Protocol</a>
