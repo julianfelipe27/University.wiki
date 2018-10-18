@@ -85,8 +85,8 @@ Divide them into fragments that do not exceed 64 KB (in practice, there are usua
 to adjust them at one time. Ethernet with the IP and TCP headers), and send each piece as a
 independent IP datagram. When data containing TCP data reaches a machine, it
 they pass to the TCP entity, which reconstructs the original byte streams.
-<p><H3>TCP Service</H3>
-
+<p><H1>TCP Service</H1>
+![](https://github.com/julianfelipe27/University/blob/master/Networks/Captura.PNG)
 
 
 <p><a href="Networks-Introduction/#important-definitions" >-UDP Protocol</a>
