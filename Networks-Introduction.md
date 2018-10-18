@@ -88,6 +88,9 @@ they pass to the TCP entity, which reconstructs the original byte streams.
 <p><H1>TCP Service</H1>
 
 ![](https://github.com/julianfelipe27/University/blob/master/Networks/Captura.PNG)
+<p>All TCP connections are full duplex and point-to-point. Full duplex means that traffic can
+Go in both directions at the same time. Point to point means that each connection has exactly
+two terminal points. TCP does not support multicasting or broadcasting.
 
 <p><a href="Networks-Introduction/#important-definitions" >-UDP Protocol</a>
 <p><a href="Networks-Introduction/#important-definitions" >-IP Protocol</a>
