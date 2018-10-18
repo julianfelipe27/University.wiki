@@ -77,7 +77,18 @@ which covers a series of concepts that you have probably heard, for example:
 
 <p>Some examples of protocols could be:
 
-<p><a href="Networks-Introduction/#important-definitions" >-TCP Protocol</a>
+<p><a href="Networks-Introduction/#important-definitions" >-TCP Protocol(RFC 4614)</a>
+<p>Each machine that supports TCP has a TCP transport entity, either a procedure of
+library, a user process or (the most common) part of the kernel. In all cases, it manages flows.
+TCP and interacts with the IP layer. A TCP entity accepts user data from local processes,
+Divide them into fragments that do not exceed 64 KB (in practice, there are usually 1460 bytes of data
+to adjust them at one time. Ethernet with the IP and TCP headers), and send each piece as a
+independent IP datagram. When data containing TCP data reaches a machine, it
+they pass to the TCP entity, which reconstructs the original byte streams.
+<p><H3>TCP Service</H3>
+
+
+
 <p><a href="Networks-Introduction/#important-definitions" >-UDP Protocol</a>
 <p><a href="Networks-Introduction/#important-definitions" >-IP Protocol</a>
 <p><a href="Networks-Introduction/#important-definitions" >-ICMP Protocol</a>
